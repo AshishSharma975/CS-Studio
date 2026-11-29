@@ -134,16 +134,7 @@ function GalleryRow({
         <section ref={sectionRef} id={id} className="relative w-full h-screen overflow-hidden bg-transparent">
             <style>{`
 .card-image-wrap {
-    transition: filter 0.4s ease, transform 0.4s ease;
-    will-change: transform;
-}
-.card-glow .card-image-wrap {
-    filter: drop-shadow(0 0 10px rgba(220, 20, 20, 0.5));
-}
-.card-glow:hover .card-image-wrap {
-    filter:
-        drop-shadow(0 0 8px rgba(255, 0, 0, 0.85))
-        drop-shadow(0 0 24px rgba(161, 0, 0, 0.6));
+    transition: opacity 0.3s ease;
 }
             `}</style>
 
@@ -158,7 +149,7 @@ function GalleryRow({
                     />
                 </div>
                 <div className="absolute inset-0 bg-[#8a0303]/5 mix-blend-multiply"></div>
-                <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[60vw] h-[60vw] bg-[#8a0303]/15 blur-[100px] rounded-full mix-blend-screen transform-gpu pointer-events-none"></div>
+                
             </div>
 
             <div

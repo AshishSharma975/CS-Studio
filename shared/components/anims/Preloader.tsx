@@ -65,7 +65,7 @@ export const Preloader = () => {
 
           <div className="relative z-10 flex justify-between items-center text-[10px] sm:text-xs font-sans tracking-[0.25em] uppercase text-neutral-500">
             <div className="flex items-center gap-2">
-              <span className="w-1.5 h-1.5 rounded-full bg-red-600 animate-pulse" />
+              <span className="w-1.5 h-1.5 rounded-full bg-[#8a0303]" />
               <span>CALCUTTA STUDIO</span>
             </div>
             <div className="tracking-[0.3em] text-neutral-600 hidden sm:block">
@@ -86,7 +86,7 @@ export const Preloader = () => {
                 width={320}
                 height={70}
                 priority
-                className="w-48 sm:w-64 md:w-80 h-auto object-contain drop-shadow-[0_0_15px_rgba(255,20,20,0.3)]"
+                className="w-48 sm:w-64 md:w-80 h-auto object-contain"
               />
               <span className="text-[9px] sm:text-[11px] font-sans font-medium tracking-[0.45em] text-neutral-400 uppercase">
                 CALCUTTASTUDIO.IN

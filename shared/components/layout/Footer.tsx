@@ -25,7 +25,7 @@ export const Footer = () => {
                             alt="Calcutta Studio"
                             width={200}
                             height={52}
-                            className="h-10 md:h-12 w-auto object-contain drop-shadow-[0_0_6px_rgba(220,38,38,0.3)] group-hover:drop-shadow-[0_0_12px_rgba(255,30,30,0.6)] transition-all duration-300"
+                            className="h-10 md:h-12 w-auto object-contain transition-all duration-300"
                         />
                     </Link>
                     <p className="text-neutral-500 font-sans text-xs tracking-[0.2em] uppercase max-w-xs leading-relaxed">

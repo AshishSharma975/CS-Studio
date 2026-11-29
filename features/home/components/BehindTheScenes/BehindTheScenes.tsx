@@ -282,7 +282,7 @@ export default function BehindTheScenes() {
       <div
         ref={videoContainerRef}
         onClick={togglePlayPause}
-        className="relative z-20 flex items-center justify-center overflow-hidden cursor-pointer group w-[88vw] max-w-sm md:max-w-6xl md:w-[90vw] h-[80vh] max-h-[840px] rounded-2xl md:rounded-3xl shadow-[0_20px_80px_rgba(0,0,0,0.95),0_0_50px_rgba(138,3,3,0.35)] will-change-transform origin-center border border-neutral-800/80 bg-neutral-950/95"
+        className="relative z-20 flex items-center justify-center overflow-hidden cursor-pointer group w-[88vw] max-w-sm md:max-w-6xl md:w-[90vw] h-[80vh] max-h-[840px] rounded-2xl md:rounded-3xl shadow-[0_30px_90px_rgba(0,0,0,0.95)] will-change-transform origin-center border border-neutral-800/80 bg-neutral-950/95"
       >
         {/* Subtle Frame Glow */}
         <div
@@ -319,7 +319,7 @@ export default function BehindTheScenes() {
           </div>
 
           <div className="flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-red-600 animate-pulse" />
+            <span className="w-2 h-2 rounded-full bg-[#8a0303]" />
             <span className="text-[10px] font-mono tracking-widest uppercase text-neutral-400">
               Calcutta Studio Official
             </span>

@@ -30,7 +30,7 @@ export const Header = () => {
                 width={180}
                 height={46}
                 priority
-                className="h-8 sm:h-9 md:h-10 w-auto object-contain transition-all duration-300 drop-shadow-[0_0_6px_rgba(220,38,38,0.3)] group-hover:drop-shadow-[0_0_12px_rgba(255,30,30,0.6)]"
+                className="h-8 sm:h-9 md:h-10 w-auto object-contain transition-all duration-300"
               />
             </Link>
 

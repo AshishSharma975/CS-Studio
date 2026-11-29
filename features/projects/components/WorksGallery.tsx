@@ -201,7 +201,7 @@ function EditorialReelRow({
           <h3
             className={`text-xl sm:text-2xl md:text-3xl font-cinzel tracking-normal transition-all duration-300 ${
               isActive
-                ? "text-white drop-shadow-[0_0_12px_rgba(255,50,50,0.35)] translate-x-1"
+                ? "text-white translate-x-1"
                 : "text-neutral-400 group-hover:text-neutral-200"
             }`}
           >
@@ -245,7 +245,7 @@ function EditorialReelRow({
       >
         <div className="overflow-hidden min-h-0">
           <div className="px-2 sm:px-4 pb-8 pt-1">
-            <div className="relative w-full max-w-xl mx-auto rounded-xl overflow-hidden border border-white/10 bg-[#080808] shadow-[0_0_35px_rgba(180,20,20,0.25)]">
+            <div className="relative w-full max-w-xl mx-auto rounded-xl overflow-hidden border border-white/10 bg-[#080808] shadow-[0_20px_50px_rgba(0,0,0,0.85)]">
               <div className="flex items-center justify-between px-3.5 py-2 border-b border-white/10 bg-white/[0.03]">
                 <div className="flex items-center gap-1.5">
                   <span className="w-2.5 h-2.5 rounded-full bg-red-600/90" />
@@ -460,29 +460,7 @@ const GalleryContent = () => {
     >
       <style>{`
         .card-image-wrap {
-          transition: filter 0.4s ease, transform 0.4s ease;
-          will-change: filter, transform;
-        }
-        .card-glow .card-image-wrap {
-          filter: drop-shadow(0 0 8px rgba(220, 20, 20, 0.45));
-        }
-
-        @media (max-width: 768px) {
-          .card-glow .card-image-wrap {
-            filter: drop-shadow(0 2px 8px rgba(180, 10, 10, 0.4));
-          }
-          .card-glow:hover .card-image-wrap {
-            filter: drop-shadow(0 4px 12px rgba(255, 20, 20, 0.6));
-          }
-        }
-
-        @media (min-width: 769px) {
-          .card-glow:hover .card-image-wrap {
-            filter:
-              drop-shadow(0 0 8px rgba(255, 0, 0, 0.85))
-              drop-shadow(0 0 24px rgba(161, 0, 0, 0.6))
-              drop-shadow(0 0 50px rgba(138, 3, 3, 0.3));
-          }
+          transition: border-color 0.3s ease, opacity 0.3s ease;
         }
       `}</style>
 
@@ -496,15 +474,15 @@ const GalleryContent = () => {
               onClick={() => setActiveCategory(tab.value)}
               className={`relative pb-3 text-base md:text-lg font-sans tracking-[0.3em] uppercase transition-all duration-300 cursor-pointer select-none ${
                 isActive
-                  ? "text-[#ff1a1a] drop-shadow-[0_0_14px_rgba(255,0,0,0.85)] font-semibold scale-105"
-                  : "text-neutral-500 hover:text-neutral-200"
+                  ? "text-white font-medium"
+                  : "text-neutral-500 hover:text-neutral-300"
               }`}
             >
               <span>{tab.label}</span>
               {isActive && (
                 <motion.div
                   layoutId="activeFilterUnderline"
-                  className="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#ff1a1a] to-transparent drop-shadow-[0_0_8px_rgba(255,0,0,0.9)]"
+                  className="absolute bottom-0 left-0 right-0 h-[1.5px] bg-[#8a0303]"
                   transition={{ type: "spring", stiffness: 380, damping: 30 }}
                 />
               )}
