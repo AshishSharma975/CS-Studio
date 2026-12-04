@@ -200,8 +200,8 @@ function GalleryRow({
                                         alt={project.title}
                                         fill
                                         sizes="(max-width: 768px) 75vw, (max-width: 1200px) 50vw, 500px"
-                                        priority={i < 2}
-                                        loading={i < 2 ? "eager" : "lazy"}
+                                        priority={i < 4}
+                                        loading="eager"
                                         className="photo-bw-reveal object-contain group-hover:scale-[1.02]"
                                     />
                                 </div>

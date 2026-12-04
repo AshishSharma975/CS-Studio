@@ -296,7 +296,7 @@ function EditorialReelRow({
                   src={reel.src}
                   loop
                   playsInline
-                  preload="none"
+                  preload="metadata"
                   muted={isMuted}
                   className="relative z-10 h-full w-auto aspect-[9/16] object-cover rounded-md shadow-2xl"
                 />
