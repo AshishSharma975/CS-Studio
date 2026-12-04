@@ -90,9 +90,6 @@ export default function About() {
               fill
               priority
               className="photo-bw-reveal object-cover object-top group-hover:scale-105"
-              style={{
-                filter: isHovered ? "grayscale(0%) contrast(100%)" : undefined,
-              }}
               sizes="(max-width: 768px) 100vw, 50vw"
             />
 
