@@ -75,7 +75,8 @@ body.modal-open .social-sidebar {
 /* ── Real Color Transition: Desktop Hover & Mobile Screen-Center ── */
 .photo-bw-reveal {
   filter: grayscale(100%) contrast(110%);
-  transition: filter 1.4s cubic-bezier(0.22, 1, 0.36, 1), transform 1.4s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: filter 1.4s cubic-bezier(0.22, 1, 0.36, 1), transform 1.4s cubic-bezier(0.22, 1, 0.36, 1), scale 1.4s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: filter, transform, scale;
   transform: translateZ(0);
 }
 
