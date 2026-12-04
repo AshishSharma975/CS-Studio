@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useEffect, useState } from "react";
+import { useRef, useEffect } from "react";
 import Image from "next/image";
 import gsap from "gsap";
 import ScrollTrigger from "gsap/ScrollTrigger";
@@ -12,7 +12,6 @@ export default function About() {
   const containerRef = useRef<HTMLElement>(null);
   const leftColRef = useRef<HTMLDivElement>(null);
   const rightColRef = useRef<HTMLDivElement>(null);
-  const [isHovered, setIsHovered] = useState(false);
 
   useGSAP(
     () => {
@@ -73,16 +72,6 @@ export default function About() {
         >
           <div
             className="group relative ml-auto mr-0 h-[90%] w-full max-w-sm overflow-hidden rounded-2xl border border-white/15 bg-[#0a0a0a] shadow-2xl md:mr-8 lg:mr-12 cursor-pointer transition-all duration-700 select-none"
-            onMouseEnter={() => {
-              if (typeof window !== "undefined" && window.matchMedia("(hover: hover)").matches) {
-                setIsHovered(true);
-              }
-            }}
-            onMouseLeave={() => {
-              if (typeof window !== "undefined" && window.matchMedia("(hover: hover)").matches) {
-                setIsHovered(false);
-              }
-            }}
           >
             <Image
               src="/assets/images/my.jpeg"
